@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Autoblog Article API](#autoblog-article-api) | `/v2/autoblog/article` | 2 | Read one Autoblog story |
-| [Autoblog Search API](#autoblog-search-api) | `/v2/autoblog/search` | 2 | List Autoblog stories from the front page or a keyword. |
+| [Autoblog Article API](#autoblog-article-api) | `/v2/autoblog/article` | 200 | Read one Autoblog story |
+| [Autoblog Search API](#autoblog-search-api) | `/v2/autoblog/search` | 200 | List Autoblog stories from the front page or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Autoblog story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/autoblog/article` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/autoblog/article` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -134,7 +134,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List Autoblog stories from the front page or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/autoblog/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/autoblog/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -285,7 +285,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/autoblog/article` **2**, `/v2/autoblog/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/autoblog/article` **200**, `/v2/autoblog/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Autoblog API return?
 
